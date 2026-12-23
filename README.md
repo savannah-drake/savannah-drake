@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/desk/hero.png" width="100%" alt="Savannah Drake, data science student at Emory and Data Strategy &amp; Analytics Intern at Invest Atlanta. Open to summer 2027 internships." />
+<img src="assets/desk/hero.png" width="100%" alt="Savannah Drake, data science student at Emory and Data Strategy &amp; Analytics Intern at Invest Atlanta. Incoming summer 2027 intern at Thought Logic Consulting." />
 
 <a href="https://savannah-drake.github.io"><img src="assets/desk/players.png" width="100%" alt="Three avatars of Savannah. Visit the portfolio." /></a>
 
